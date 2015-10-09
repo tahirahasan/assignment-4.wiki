@@ -1,75 +1,44 @@
-                          abstract class in java.
-a class which is declared  abstrct key word is called abstract class in java,
-and abstract method is declared and does not have to implemetation is known as abstract. It can have abstract and non abstract methods.
-  Abstraction is a process of hiding the implementation details and showing only functionality to the  user.
- Another way, it shows only important things to the user and hides the internal details. 
- Ways to achieve Abstraction
+abstract class in java.
+A class that is declared with the keyword abstract is known as abstract class in java. It can have abstract and non-abstract methods. Abstraction is a process of hiding the implementation details and showing only functionality to the users.Another way it shows only important things to the users and hide internal details. Forexample sending sms you just type the text and send the message.You don't know the internal processing about the message delivery.
 
-.
-
-Syntax:
-
-Abstract class class_name{ }
-
-Example:
-
-abstract class Car{
-
-abstract void run();
-
-}
-
-class Honda extends Car
-
+abstract method.
+An abstract class is a class that is declared abstractit may or may not include abstract methods. Abstract classes cannot be instantiated, but they can be subclassed.
+example.
+abstract class Shape
 {
+      public static float pi = 3.142; 
+      protected float height;
+      protected float width;
 
-void run()
+      abstract float area();
 
+class Square extends Shape
 {
+      Square(float h, float w)
+      {
+             height = h;
+             width = w;
+      }
 
-System.out.println("running very fast");
-
+      float area()
+      {
+              
+            return height * width;
+       }
 }
-
-public static void main(String args[]){
-
-Car obj = new Honda();
-
-obj.run();
-
-}
-}
-
-Interface in Java:
-
-An interface is a reference type, similar to a class, that can contain only constants, method signatures, default methods, static methods, and nested types. Method bodies exist only for default methods and static methods. Interfaces cannot be instantiated.They can only be implemented by classes or extended by other interfaces.
-
-Example:
-
-interface PrintTable{
-
-void PrintTable();
-
-}
-
-class Table implements PrintTable{
-
-public void PrintTable(){
-
-int a=2;
-
-for(int i=1;i<10;i++)
-
+what is interface?
+An interface is a blueprint of class.It has static constant and abstract method only. The interface in java is a mechanism to achieve fully abstraction and multiple inheritance in java. There can be only abstract methods in the java interface not method body.
+interface Parent
 {
-
-System.out.println(a+" * " + i + " = "+a * i);
-
+void show();
 }
 
-public static void main(String args[]){
-
-Table obj = new Table();
-
-obj.PrintTable();
-
+class Child implements Parent
+{
+public void show() 
+{
+System.out.println("Child");
 }
+
+      
+       
